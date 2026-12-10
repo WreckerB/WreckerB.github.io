@@ -1,1 +1,0 @@
-import{Rt as e,St as t,mt as n}from"./Dj9X_SBy.js";import{t as r}from"./DVcuW32S.js";var i=t({__name:`galgame`,setup(t){return(t,i)=>(e(),n(r))}});export{i as default};

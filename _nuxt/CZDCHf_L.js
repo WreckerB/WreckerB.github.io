@@ -1,1 +1,0 @@
-import{Rt as e,St as t,mt as n}from"./Dj9X_SBy.js";import{t as r}from"./BiMiuKXT.js";var i=t({__name:`pillow`,setup(t){return(t,i)=>(e(),n(r))}});export{i as default};
