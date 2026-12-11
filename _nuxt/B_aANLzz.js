@@ -1,1 +1,0 @@
-import{Ct as e,mt as t,zt as n}from"./D-e_O-Zm.js";import{t as r}from"./DAq4rS-1.js";var i=e({__name:`device`,setup(e){return(e,i)=>(n(),t(r))}});export{i as default};

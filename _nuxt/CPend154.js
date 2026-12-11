@@ -1,1 +1,0 @@
-import{Ct as e,mt as t,zt as n}from"./D-e_O-Zm.js";import{t as r}from"./B1C5hlAV.js";var i=e({__name:`index`,setup(e){return(e,i)=>(n(),t(r))}});export{i as default};

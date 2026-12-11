@@ -1,0 +1,1 @@
+import{Ct as e,mt as t,zt as n}from"./tK6u2GOZ.js";import{t as r}from"./DgZqduqm.js";var i=e({__name:`device`,setup(e){return(e,i)=>(n(),t(r))}});export{i as default};
